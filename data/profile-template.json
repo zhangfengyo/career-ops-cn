@@ -1,0 +1,28 @@
+# profile.json
+
+个人求职配置文件模板
+
+## 使用方法
+
+1. 复制此文件为 `profile.json`
+2. 填写个人信息
+3. 运行 `/career-ops-cn setup` 初始化
+
+## 字段说明
+
+| 字段 | 必填 | 说明 |
+|------|------|------|
+| profile.姓名 | 是 | 真实姓名 |
+| profile.电话 | 是 | 手机号 |
+| profile.邮箱 | 是 | 常用邮箱 |
+| profile.当前城市 | 是 | 所在城市 |
+| profile.期望城市 | 是 | 期望工作城市列表 |
+| profile.工作年限 | 是 | 整数 |
+| profile.学历 | 是 | 本科/硕士/大专等 |
+| profile.求职状态 | 是 | 离职/在职/暂不考虑 |
+| profile.当前薪资 | 是 | 最近月薪（税前） |
+| profile.期望薪资 | 是 | 月薪范围 |
+| skills.* | 是 | 技术栈列表 |
+| projects | 是 | 项目经历 |
+| target_roles | 是 | 目标岗位列表 |
+| application_preferences | 否 | 投递偏好 |
